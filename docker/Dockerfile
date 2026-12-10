@@ -5,7 +5,7 @@
 # Fork: pinned to an exact Node.js 24 release so a rebuild can't silently pick
 # up a different Node (upstream tracks the floating `24` tag). To bump, change
 # the version on this line; --build-arg NODE_VERSION=<x.y.z> still overrides.
-ARG NODE_VERSION=24.23.0
+ARG NODE_VERSION=24.24.0
 
 ################# Monolith Builder ##############
 FROM rust:1-bookworm AS monolith_builder
